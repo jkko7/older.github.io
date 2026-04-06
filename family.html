@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>家人管理後台</title>
+    <style>
+        body {
+            font-family: "Microsoft JhengHei", sans-serif;
+            background: #f0f2f5;
+            padding: 20px;
+        }
+        
+        .card {
+            background: white;
+            padding: 20px;
+            border-radius: 12px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            margin-bottom: 20px;
+        }
+        
+        h1 {
+            color: #4834D4;
+            font-size: 24px;
+        }
+        
+        .upload-area {
+            border: 2px dashed #ccc;
+            padding: 30px;
+            text-align: center;
+            cursor: pointer;
+        }
+        
+        .status-badge {
+            background: #e1f5fe;
+            color: #01579b;
+            padding: 5px 10px;
+            border-radius: 4px;
+            font-size: 14px;
+        }
+    </style>
+</head>
+
+<body>
+    <h1>❤️ 溝通助手 - 家人管理中心</h1>
+
+    <div class="card">
+        <h2>影像模型更新</h2>
+        <p>提供新的視訊或照片，讓 AI 說話更像您。</p>
+        <div class="upload-area" onclick="document.getElementById('f-input').click()">
+            點擊此處上傳家人近期影像 (.mp4 / .jpg)
+        </div>
+        <input type="file" id="f-input" style="display:none">
+    </div>
+
+    <div class="card">
+        <h2>目前狀態</h2>
+        <span class="status-badge">AI 學習中 (85%)</span>
+        <p style="margin-top:10px; color:#666;">長者上次通話時間：今天 14:20</p>
+    </div>
+
+    <div class="card">
+        <h2>通話紀錄回顧</h2>
+        <p>看看長者今天聊了什麼？</p>
+        <div style="background:#f9f9f9; padding:10px; border-radius:8px;">
+            <strong>長者：</strong>「今天中午吃什麼好呢？」<br>
+            <strong>AI 回覆：</strong>「吃您最喜歡的排骨麵如何？」
+        </div>
+    </div>
+</body>
+
+</html>
